@@ -12,7 +12,7 @@ const pages = {
 };
 
 const assets = [
-  "/assets/index-CNzUj5v5.css",
+  "/assets/index-xAt0hfNr.css",
   "/ahmed-sylla.jpg",
   "/Ahmed-Sylla-CV.pdf",
   "/og.png",

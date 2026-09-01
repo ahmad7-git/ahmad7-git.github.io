@@ -38,7 +38,9 @@ for (const [route, output] of Object.entries(pages)) {
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
     .replace(/<link\b[^>]*rel="modulepreload"[^>]*>/gi, "")
     .replace(/<style data-vinext-fonts>[\s\S]*?<\/style>/gi, "")
-    .replaceAll(source, destination.origin);
+    .replaceAll(source, destination.origin)
+    .replaceAll("http://localhost:8080", `${destination.origin}/demos/boutique-react/`)
+    .replaceAll("http://localhost:9000", `${destination.origin}/demos/eggscape/`);
   await mkdir(dirname(join(process.cwd(), output)), { recursive: true });
   await writeFile(join(process.cwd(), output), html, "utf8");
 }

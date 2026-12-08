@@ -17,7 +17,6 @@ const assets = [
   "/Ahmed-Sylla-CV.pdf",
   "/og.png",
   "/favicon.svg",
-  "/logos/supinfo.png",
   "/logos/universite-lille.png",
   "/logos/polytech-lille.png",
   "/logos/la-voix-du-nord.png",
